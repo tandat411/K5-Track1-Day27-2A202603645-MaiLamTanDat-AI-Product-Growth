@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Tỷ lệ kích hoạt nhà xe từ đối tác, hiện 7,1% trong 14 ngày đầu (1/14 nhà xe; cả 60 ngày là 35,7%), ĐỎ.
+- Luật chạy đầu tiên: Luật 1, vì L1 trong 14 ngày đầu chỉ đạt 7,1% (< ngưỡng ĐỎ 15%) kéo dài qua 60 ngày trên mẫu 14 nhà xe (≥ 10 nhà xe).
+- Tôi sẽ KHÔNG: Không ký thêm đối tác nền tảng phần mềm mới hoặc tung ưu đãi giảm giá để kéo số lượng đăng ký khi phễu kích hoạt hiện tại đang tắc.
